@@ -14,10 +14,10 @@ An LLM tool that reads clerks' free-text notes about freight overcharges and spl
 A prototype that answers five questions about a cloud estate: what resources exist, who owns each one, which workload and environment it serves, where that information is missing or wrong, and what changed since the last snapshot. The results appear in Power BI as eight KPIs. All data in the project is synthetic.  
 *My part:* I wrote the table and column data dictionary, built a tool that drafts ownership and environment reference files from a snapshot, automated rolling each month's dataset forward from the previous one, and hand-checked generated resources against the answer key.
 
-**[Employee Training Management Database](https://github.com/rachelchen1209/Employee-Training-Management-Database)** · Oracle SQL  
+**Employee Training Management Database** · Oracle SQL  
 A normalized six-table schema with full constraints and 12 analytical reports. The reports use window functions (`RANK`, `DENSE_RANK`, `NTILE`), hierarchical queries (`CONNECT BY`), and conditional aggregation to analyze training spend, performance, and the org chart.
 
-**[Citation Support System](https://github.com/rachelchen1209/Citation-Support-System)** · Java  
+**Citation Support System** · Java  
 An object-oriented console app for managing citation records. It has role-based users built with a factory pattern, plus search, sorting, reporting, and CSV persistence.
 
 ## Tools
